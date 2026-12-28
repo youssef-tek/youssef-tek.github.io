@@ -151,7 +151,7 @@ p{margin:0}
 
 /* ---------- sections ---------- */
 
-.section{padding:96px 0;border-top:1px solid var(--line)}
+.section{padding:96px 0;border-top:1px solid var(--line);scroll-margin-top:84px}
 
 .section-head{max-width:34em;margin-bottom:52px}
 .section-head h2{font-size:clamp(26px,3.6vw,42px)}
