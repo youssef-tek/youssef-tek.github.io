@@ -247,7 +247,7 @@ p{margin:0}
 /* ---------- contact ---------- */
 
 .contact{background:var(--ink);color:#fff;border-top:0}
-.contact-inner{text-align:center;padding:104px 0}
+.contact-inner{text-align:center;padding:104px 22px}
 .contact h2{font-size:clamp(28px,4.4vw,50px);color:#fff;letter-spacing:-0.03em;line-height:1.16}
 .contact p{margin-top:18px;color:rgba(255,255,255,.62);font-size:16px}
 .contact .btn{margin-top:36px}
@@ -316,7 +316,7 @@ p{margin:0}
   .section-head{margin-bottom:34px}
   .work-grid{grid-template-columns:1fr;gap:44px}
   .steps{grid-template-columns:1fr;gap:26px}
-  .contact-inner{padding:72px 0}
+  .contact-inner{padding:72px 22px}
   .wa-float{inset-block-end:16px;inset-inline-end:16px;width:44px;height:44px}
 }
 
@@ -355,7 +355,7 @@ p{margin:0}
 .reel.is-playing{cursor:default}
 .reel.is-playing .reel-play{display:none}
 
-.reel-video{aspect-ratio:9/16;object-fit:cover;cursor:default;background:#000}
+.reel-video{aspect-ratio:9/16;height:auto;object-fit:cover;cursor:default;background:#000}
 
 .works-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
 .works-grid-3{grid-template-columns:repeat(3,1fr);gap:34px}
