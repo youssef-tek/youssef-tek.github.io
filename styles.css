@@ -325,3 +325,62 @@ p{margin:0}
   [data-reveal]{opacity:1;transform:none;transition:none}
   *{transition:none!important}
 }
+
+/* ---------- portfolio: works players ---------- */
+
+.works-featured{
+  display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center;
+  margin-bottom:64px;
+}
+.works-featured-text h3{font-size:24px;font-weight:500;letter-spacing:-0.02em;margin:12px 0 10px}
+.works-featured-text p{font-size:15px;color:var(--muted);max-width:26em}
+
+.reel{
+  position:relative;display:block;width:100%;padding:0;border:0;
+  background:var(--sand);overflow:hidden;
+  aspect-ratio:9/16;cursor:pointer;
+  font-family:inherit;
+}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.reel:hover img{transform:scale(1.03)}
+.reel-wide{aspect-ratio:16/9}
+.reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.reel-play{
+  position:absolute;inset:0;margin:auto;width:58px;height:58px;
+  display:grid;place-items:center;
+  background:rgba(14,14,14,.74);color:#fff;
+  transition:background .25s, transform .25s;
+}
+.reel:hover .reel-play{background:var(--ink);transform:scale(1.06)}
+.reel.is-playing{cursor:default}
+.reel.is-playing .reel-play{display:none}
+
+.reel-video{aspect-ratio:9/16;object-fit:cover;cursor:default;background:#000}
+
+.works-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.works-grid-3{grid-template-columns:repeat(3,1fr);gap:34px}
+
+.work-reel h3{font-size:15.5px;font-weight:500;line-height:1.5;margin-top:15px}
+.work-reel p{font-size:13.5px;color:var(--muted);line-height:1.7;margin-top:5px}
+.reel-dur-inline{font-size:12px;font-weight:400;color:var(--muted);white-space:nowrap}
+
+.offer-grid{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:start}
+.offer-grid h2{font-size:clamp(26px,3.6vw,42px)}
+.offer-text p{font-size:17px;color:var(--muted)}
+.offer-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+.contact-meta a{border-bottom:1px solid rgba(255,255,255,.35);transition:border-color .2s}
+.contact-meta a:hover{border-color:#fff}
+
+@media (max-width:1000px){
+  .works-featured{grid-template-columns:1fr;gap:22px}
+  .works-grid,.works-grid-3{grid-template-columns:repeat(2,1fr);gap:26px}
+  .offer-grid{grid-template-columns:1fr;gap:18px}
+}
+
+@media (max-width:560px){
+  .works-grid,.works-grid-3{gap:18px}
+  .works-grid-3{grid-template-columns:1fr}
+  .reel-play{width:48px;height:48px}
+  .work-reel h3{font-size:14.5px}
+}
