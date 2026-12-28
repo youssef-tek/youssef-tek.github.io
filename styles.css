@@ -312,7 +312,7 @@ p{margin:0}
   .hero h1{letter-spacing:-0.025em}
   .hero-feature{margin-top:40px}
   .trust{margin-top:32px;padding-top:18px}
-  .trust li{padding-inline-end:0;margin-inline-end:0;border:0;width:100%;padding-bottom:8px}
+  .trust li{padding:0 0 8px;margin:0;border:0;width:100%}
   .section{padding:64px 0}
   .section-head{margin-bottom:34px}
   .work-grid{grid-template-columns:1fr;gap:44px}
